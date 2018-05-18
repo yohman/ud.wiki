@@ -8,3 +8,9 @@ First, the new layer must be added to the drop down menu. Scroll down to about l
 
     <li><a href="#" title="CommercialGentrification_1990_2013" class="CommercialGentrification_1990_2013">Commercial Gentrification (1990-2013)</a></li>
 
+The title and class parameters are the same and should not contain any spaces. We will use this parameter to access this later using javascript.
+
+## Edit js/ud.js
+First, define the new layer. Around line 53, add the following line:
+
+    UD.ChangeInSection8HH_2000_2015 = "https://uducla.cartodb.com/api/v2/viz/4fe8449c-e338-4299-8627-d978b1d9c734/viz.json";
