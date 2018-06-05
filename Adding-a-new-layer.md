@@ -1,17 +1,21 @@
 ## 1. Make a map in Carto
 
 To add a new layer, you must first author a new map in Carto. Here is an example of how to add the following map to the maproom:
+<img src="https://raw.githubusercontent.com/yohman/ud/master/images/ud%20map.png" width=600>
 
 Commercial Gentrification (1990-2013)
 * [https://uducla.carto.com/builder/c1304294-58ce-4ab7-87d1-d62e5b89e2c7/embed](https://uducla.carto.com/builder/c1304294-58ce-4ab7-87d1-d62e5b89e2c7/embed)
 
 ## 2. Map ID
 
+<img src="https://raw.githubusercontent.com/yohman/ud/master/images/ud%20map%20id.png">
+
 Take a note of the Map ID. This is not readily available to you, it is part of the URL when you author the map. For this example map the map ID is:
 
 `c1304294-58ce-4ab7-87d1-d62e5b89e2c7`
 
 ## 3. Enable POPUP HOVER
+<img src="https://raw.githubusercontent.com/yohman/ud/master/images/ud%20hover.png">
 
 This may seem counter-intuitive, but in order to make the map show up, do the following:
 1. In the Carto Builder, table of contents, click on the layer you are adding
